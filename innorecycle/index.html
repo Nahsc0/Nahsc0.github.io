@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InnoReCycle • Kaduna | InnoHealth Technologies</title>
+<meta name="description" content="Explore InnoHealth’s proposed Kaduna recycling pilot, find out how to sort everyday waste and estimate how much heat food scraps could produce.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="./styles.css"><script defer src="./app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#sort">Skip to sorting guide</a>
+<header><div class="wrap bar">
+<a href="https://innohealth.tech/" class="brand"><img src="./assets/innohealth.svg" alt="InnoHealth"><span>Technologies</span></a>
+<button id="toggle" aria-expanded="false" aria-controls="links" hidden>Menu ☰</button>
+<nav id="links"><a href="#sort">Sorting guide</a><a href="#pilot">The pilot</a><a href="#biogas">Biogas</a><a href="#results">Results</a><a href="#faq">FAQs</a></nav>
+<a class="external" href="https://innohealth.tech/">Visit InnoHealth ↗</a></div></header>
+<main>
+<div class="wrap hero"><div>
+<div class="tag"><i></i>Kaduna State, Nigeria</div>
+<h1>Inno<span>ReCycle</span></h1>
+<h2>A cleaner way to collect waste in Kaduna.</h2>
+<p>InnoHealth is exploring a shared collection service for homes, hotels and restaurants in Ungwan Rimi and Malali.</p>
+<div class="actions"><a class="btn" href="#sort">Learn how to sort <b>↓</b></a><a href="#pilot">Explore the pilot →</a></div>
+<small>Proposed pilot • Service has not started</small>
+</div><img class="scene" src="./assets/kaduna.webp" alt="Illustration of a collector in safety gear with a closed bin, glass bottles and flattened boxes at a Kaduna compound gate."></div>
+<section id="sort" class="tint"><div class="wrap">
+<div class="row"><div><div class="label">Sorting guide</div><h2>What goes where?</h2></div>
+<label id="find" hidden><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" aria-label="Search waste items" placeholder="Search rice, bottles, oil…" autocomplete="off"></label></div>
+<div class="grid" id="items">
+<details data-tags="rice beans yam fruit vegetable peel leftovers bread bones banana"><summary><svg viewBox="0 0 24 24"><path d="M12 8Q3 3 3 13q2 11 9 8q7 3 9-8q0-10-9-5M12 8Q11 1 6 2M13 6Q13 1 19 2Q18 7 13 6Z"/></svg>Food scraps</summary><p>Empty rice, peelings and leftovers into a lidded food bin. Remove wrappers and cutlery. Ask the processor about bones. Accepted scraps can become biogas or compost.</p></details>
+<details data-tags="jar drinks beverage glass bottle"><summary><svg viewBox="0 0 24 24"><path d="M9 2h6v6l3 4v9H6v-9l3-4ZM9 5h6M6 14h12M6 18h12"/></svg>Glass bottles</summary><p>Empty intact bottles and stand them in a rigid crate. Keep ceramics out. Returnable bottles can be reused and suitable glass can be melted down. Leave broken glass to trained handlers.</p></details>
+<details data-tags="box boxes paper carton packaging"><summary><svg viewBox="0 0 24 24"><path d="M2 7l10-5 10 5v11l-10 5-10-5ZM2 7l10 5 10-5M12 12v11M7 5l10 5v4"/></svg>Cardboard &amp; cartons</summary><p>Flatten dry boxes, remove liners and tie the stack under cover. Keep greasy pizza boxes and lined drink cartons separate. Paper mills can turn clean board into new packaging.</p></details>
+<details data-tags="polythene nylon sachet shopping wrap"><summary><svg viewBox="0 0 24 24"><path d="M4 3h4v5q4 4 8 0V3h4l1 18H3Z"/></svg>Plastic bags &amp; film</summary><p>Bundle clean, dry bags together. Keep oily film and multilayer sachets out unless a recycler accepts them. Clean film can become pellets for non-food products.</p></details>
+<details data-tags="water soda soft drink coke plastic bottle"><summary><svg viewBox="0 0 24 24"><path d="M9 2h6v5l2 3v11H7V10l2-3ZM9 5h6M7 12h10M7 16h10"/></svg>PET bottles</summary><p>Empty water and soft drink bottles marked PET or 1. Keep them in a separate sack and exclude chemical containers. Recyclers can turn PET into flakes for fibre or packaging.</p></details>
+<details data-tags="frying vegetable palm grease sunflower"><summary><svg viewBox="0 0 24 24"><path d="M12 2C8 8 4 11 4 14a8 8 0 0 0 16 0c0-3-4-6-8-12ZM8 14q0 4 4 4"/></svg>Used cooking oil</summary><p>Let cooking oil cool completely, then seal it in a labelled, leakproof container. Keep out water and engine oil. Industrial processors can use it for soap or biodiesel. Never pour it down a drain.</p></details>
+</div><p id="none" role="status" hidden>No match. Try a broader term or check the exclusions below.</p>
+<aside><strong>Outside the pilot</strong> &nbsp; Medical waste, sharps, batteries, chemicals and engine oil require specialist disposal. Leave hazardous items alone and contact a qualified waste handler.</aside>
+</div></section>
+<section id="pilot"><div class="wrap split"><div><div class="label">The pilot</div><h2>Collection near you</h2><p>We plan to start with 100 homes sharing 10 gates, five restaurants and two hotels. Choose a site to see its proposed routine.</p><div class="tabs" hidden><button aria-pressed="true">Home</button><button aria-pressed="false">Restaurant</button><button aria-pressed="false">Hotel</button></div></div>
+<div class="card" aria-live="polite">
+<article><h3>Home collection</h3><strong>Three visits a week</strong><p>Ten households would share one collection point at the gate. The route would run on Monday, Wednesday and Friday or Tuesday, Thursday and Saturday.</p><p>Keep food covered, dry items in separate sacks and glass in a rigid crate.</p></article>
+<article><h3>Restaurant collection</h3><strong>Monday to Saturday</strong><p>Staff would exchange closed food bins daily, collect dry materials twice a week and check oil containers weekly.</p><p>Keep cartons under cover and cooled cooking oil in labelled, sealed cans.</p></article>
+<article><h3>Hotel collection</h3><strong>Monday to Saturday</strong><p>The team would collect food daily, dry materials twice a week and check oil weekly. Arrange extra event pickups in advance.</p><p>Assign a steward to maintain a secure service bay with separate bins, glass crates and a spill tray for oil.</p></article>
+<small>InnoReCycle • Proposed pilot. Service has not started.</small>
+<button hidden id="print">Print this guide</button></div></div></section>
+<section id="biogas"><div class="wrap split"><div><div class="label">Biogas calculator</div><h2>From food scraps to heat</h2><p>A qualified partner could use a sealed digester to break down food without oxygen. A nearby laundry could pay for the heat from the gas. The remaining material needs testing and approval before use on soil.</p></div>
+<div class="calc"><label for="mass">Accepted food per month</label><h3><output id="tons" for="mass">30</output> tonnes</h3><input id="mass" type="range" min="0" max="30" value="30" disabled>
+<div class="row"><div><small>Raw biogas</small><strong id="gas">3,600 m³</strong></div><div><small>Useful heat</small><strong id="heat">14,700 kWh</strong></div></div>
+<details><summary>How we estimate monthly output</summary><p>We assume 120 m³ of gas per tonne, 21 MJ per m³ and 70% useful heat recovery. Divide megajoules by 3.6 to get kWh. These are illustrative estimates. Actual yields depend on the food mix and equipment.</p></details></div></div></section>
+<section id="results"><div class="wrap"><div class="label">Results</div><h2>What we aim to reach</h2><p>No verified results yet. These are targets for full operation.</p>
+<div class="metrics"><div><b>600</b>Homes</div><div><b>30</b>Restaurants</div><div><b>10</b>Hotels</div><div><b>100</b>Collection points</div><div><b>60 t</b>Waste per month</div></div>
+<details><summary>How will we track progress?</summary><p>We’ll compare completed pickups with the scheduled stops each week. We’ll count material as recovered only after the receiving partner confirms recovery, excluding rejected loads.</p></details></div></section>
+<section id="faq" class="tint"><div class="wrap split"><h2>Common questions</h2><div>
+<details><summary>Can I book a pickup?</summary><p>Collections have not started. The proposed trial covers parts of Ungwan Rimi and Malali in Kaduna North.</p></details>
+<details><summary>Why separate food from dry items?</summary><p>Food can spoil paper and other materials. Keep wet scraps covered and away from dry items so recyclers can accept more of each load.</p></details>
+<details><summary>What if my item isn’t listed?</summary><p>Leave it out until a qualified collector confirms acceptance. The pilot excludes medical waste, sharps, batteries, chemicals and engine oil.</p></details>
+<details><summary>Where can I follow the pilot?</summary><p>Check the <a href="#results">results section</a> for progress or visit <a href="https://innohealth.tech/">InnoHealth Technologies</a> for project news.</p></details>
+</div></div></section></main>
+<footer class="wrap"><strong>InnoReCycle</strong> · A Healthy Public Environment initiative of InnoHealth Africa Technologies Ltd.<p>Searches and calculations stay on your device. This app adds no trackers. <a href="#top">Back to top ↑</a></p></footer></body></html>
