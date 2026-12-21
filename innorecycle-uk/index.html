@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InnoRecycle UK | Glasgow waste planner</title>
+<meta name="description" content="Plan commercial bin uplifts in Glasgow. Explore example prices, sorting advice and food waste energy estimates for local businesses and schools.">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body id="top">
+<header><div class="wrap bar"><a class="brand" href="https://innohealth.tech/"><img src="assets/innohealth.svg" alt="InnoHealth"><span>Technologies</span></a>
+<nav><a href="#plan">Bin planner</a><a href="#area">Neighbourhoods</a><a href="#sort">Sorting guide</a><a href="#energy">Biogas</a></nav>
+<span class="location">Glasgow, Scotland</span></div></header>
+<main>
+<div class="wrap intro"><div class="copy"><strong class="label">Proposed Glasgow pilot</strong>
+<h1>Inno<span>Recycle</span> UK</h1><h2>What will your bins cost?</h2>
+<p>From a wee shop in Partick to a busy hotel by the Clyde, plan your collections around the way you work.</p>
+<a href="#plan" class="btn">Estimate my uplifts &nbsp; ↓</a>
+<small>Free planning tool. Collections haven’t started.</small></div>
+<img class="art" src="assets/clyde.webp" alt="Illustration of a recycling worker beside a sandstone café, with the Finnieston Crane and Clyde Arc in the background."></div>
+<section id="plan"><div class="wrap"><div class="label">Bin planner</div><h2>Plan a typical week</h2><p>One uplift means one bin emptied. Choose a starting point, then adjust the weekly lifts and prices to match your premises.</p>
+<noscript>Enable JavaScript to calculate costs. The sorting guide below works without it.</noscript>
+<div class="panel"><div><div class="controls"><label>Premises<select id="site"></select></label><label>Weeks per year<input id="weeks" type="number" min="1" max="52" value="52"></label></div>
+<table><thead><tr><th>Bin type</th><th>Lifts</th><th>£ per lift</th></tr></thead><tbody id="bins"></tbody></table></div>
+<div class="bill"><div class="label" id="name">Estimate</div><h3 id="month"></h3><div id="period">Average monthly cost</div><dl id="amounts" aria-live="polite"></dl><small>Illustrative rates excluding VAT, rental, extra weight and failed access. No booking or payment.</small>
+<div class="tools"><button id="print">Print plan</button><button id="reset">Reset</button></div></div></div>
+<details><summary>Where do the prices come from?</summary><p>These example rates are assumptions, not Glasgow market averages. For comparison, a 660 litre general waste uplift costs £20.95 in <a href="https://www.inverclyde.gov.uk/assets/attach/20383/Fees-charging-booklet-202627.pdf">Inverclyde’s 2026–27 schedule</a>. A Glasgow provider, <a href="https://dumpitltd.co.uk/book?wasteType=COMMERCIAL_BIN">DumpIT</a>, lists a commercial bin at £45 without specifying a size. Check your own provider’s terms. Mixed dry recycling needs a compatible collection arrangement.</p></details>
+</div></section>
+<section id="area"><div class="wrap two"><div><div class="label">Glasgow neighbourhoods</div><h2>From the close to the kerb</h2><p>Explore proposed collection areas. These examples show how local streets can affect an uplift. No routes are confirmed.</p></div>
+<div><label>Choose a neighbourhood<select id="place"><option>Partick &amp; Byres Road</option><option>Finnieston &amp; the Clyde</option><option>Merchant City</option><option>Shawlands</option></select></label><p id="tip" aria-live="polite"></p></div></div></section>
+<section id="sort"><div class="wrap"><div class="label">Staff sorting guide</div><h2>Which bin takes it?</h2><p>Check the label on your commercial bin. Colours and accepted items vary by provider.</p>
+<input type="search" id="search" aria-label="Search the sorting guide" placeholder="Try chips, glass, oil or a pizza box…">
+<div id="guide">
+<details><summary>Food scraps and coffee grounds</summary><p>Scrape chips, tatties, tea leaves and leftovers into a lidded food bin. Remove packaging. Use only liners the processor accepts. Eligible scraps can go to anaerobic digestion.</p></details>
+<details><summary>Glass bottles and jars</summary><p>Empty drinks bottles and jam jars into a glass bin. Keep ceramics, drinking glasses and window glass separate. Glass can be remelted into new containers.</p></details>
+<details><summary>Cardboard, pizza boxes and paper</summary><p>Flatten clean boxes and keep them dry. Tear off food-soiled sections and follow your provider’s residual waste guidance. Paper mills can use the clean fibres.</p></details>
+<details><summary>Plastic bottles, bags and film</summary><p>Separate empty rigid bottles for recycling. Keep soft plastic wrap, carrier bags and film out unless your collector confirms acceptance. Clean film needs its own outlet.</p></details>
+<details><summary>Used cooking oil</summary><p>Let fryer oil cool, then keep it in a sealed, labelled container for a specialist biodiesel collector. Keep water and engine oil out. Never pour oil down a drain.</p></details>
+<details><summary>Steel tins and aluminium cans</summary><p>Empty drinks cans and food tins. Place them in the contracted metal or approved mixed recycling bin for remelting. Exclude pressurised cylinders.</p></details>
+<details><summary>Batteries, sharps and clinical waste</summary><p>Keep these out of standard bins. Follow the site’s specialist disposal procedure and ask a trained handler for help. Do not handle unknown sharps.</p></details>
+</div><p id="none" hidden>No match. Check with a qualified collector before disposing of an unfamiliar item.</p></div></section>
+<section id="energy"><div class="wrap two"><div><div class="label">Food waste and biogas</div><h2>Could scraps heat a laundry?</h2><p>A specialist plant could turn separated food into gas and use it to supply heat. Move the slider to explore the potential output.</p></div>
+<div><label for="tonnes">Accepted tonnes per month</label><h3 id="mass">10 t</h3><input id="tonnes" type="range" min="0" max="50" value="10"><p id="yield" aria-live="polite"></p><small>Illustration using 120 m³ per tonne, 21 MJ per m³ and 70% useful heat recovery. Actual yields vary.</small></div></div></section>
+</main><footer class="wrap"><strong>InnoRecycle UK</strong> &nbsp; An InnoHealth environmental health proposal for Glasgow. <a href="#top">Back to top ↑</a><br>Estimates stay in your browser. No personal data entry or analytics. <a href="https://www.gov.scot/publications/duty-care-code-practice-managing-controlled-waste/">Scottish waste guidance</a></footer>
+</body></html>

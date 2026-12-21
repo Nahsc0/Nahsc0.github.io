@@ -1,0 +1,1 @@
+InnoRecycle UK — Glasgow pilot. Serve this directory as a static website. Edit the scenarios and assumed unit costs in app.js. No booking, credentials, tracking or payment processing. Poppins licence in assets. The Glasgow scene is an original AI-generated illustration. InnoHealth wordmark from InnoMama.
